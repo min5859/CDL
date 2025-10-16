@@ -7,6 +7,7 @@ from TabGPTChatbot import TabGPTChatbot
 from CameraChatbotMistral7b import CameraChatbotMistral7b
 from TabFunctionMap import TabFunctionMap
 from TabImageViewer import TabImageViewer
+from TabDifyApp import TabDifyApp
 
 # 페이지 설정
 st.set_page_config(
@@ -24,6 +25,7 @@ TABS = {
     "GPT Chatbot": TabGPTChatbot,
     "OpenSource Chatbot": CameraChatbotMistral7b,
     "Image Viewer": TabImageViewer,
+    "Dify App": TabDifyApp,
 }
 
 #st.title("CDL")
